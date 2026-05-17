@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">OSINTARIA</string>
+    <string name="app_description">AR Person Recognition System</string>
+
+    <!-- Navigation -->
+    <string name="nav_scan">SCAN</string>
+    <string name="nav_train">TRAIN</string>
+    <string name="nav_history">ARCHIVE</string>
+    <string name="nav_system">SYSTEM</string>
+
+    <!-- Scan Screen -->
+    <string name="scan_title">LIVE RECOGNITION</string>
+    <string name="scan_searching">SEARCHING...</string>
+    <string name="scan_no_match">NO MATCH</string>
+    <string name="scan_target_acquired">TARGET ACQUIRED</string>
+    <string name="scan_ai_synopsis">AI SYNOPSIS</string>
+    <string name="scan_view_full">VIEW FULL INTEL</string>
+
+    <!-- Train Screen -->
+    <string name="train_title">SUBJECT ENROLLMENT</string>
+    <string name="train_capture">CAPTURE</string>
+    <string name="train_progress">PROGRESS</string>
+    <string name="train_initialize">INITIALIZE SEQUENCE</string>
+
+    <!-- History Screen -->
+    <string name="history_title">ARCHIVE</string>
+    <string name="history_search">Search subjects...</string>
+    <string name="history_no_results">No subjects found</string>
+
+    <!-- System Screen -->
+    <string name="system_title">SYSTEM CONFIG</string>
+
+    <!-- Permissions -->
+    <string name="permission_camera">Camera access required</string>
+    <string name="permission_location">Location access optional</string>
+</resources>
